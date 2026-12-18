@@ -1,24 +1,8 @@
 {
-  "updatedAt": "2026-12-18T12:19:28.606619+00:00",
+  "updatedAt": "2026-12-18T17:49:12.049677+00:00",
   "source": "google-news-rss",
   "query": "",
   "items": [
-    {
-      "title": "Transportes teme que el nuevo sistema de seguridad ERTMS en el AVE Madrid-Andalucía se retrase hasta 2028",
-      "source": "Faro de Vigo",
-      "summary": "Transportes teme que el nuevo sistema de seguridad ERTMS en el AVE Madrid-Andalucía se retrase hasta 2028 Faro de Vigo Cuerpo manifestó sus dudas sobre la reapertura del AVE en una reunión el pasado lunes ABC En el regreso de la alta velocidad entre Madrid y A",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQzJ5eGxHeFlzeTk0UkRzNThzNjV1YXJhbVRmQzJsdGdHQkMxTmd5X3VjYy03RThpbnR3UHNmZ1dqaWRBVDdOc19nY2stTk05WjlyUVRQS0RQYko2RDV3c2VoN1Bmci1la0t5cVhKVWVIYlV2dXBzX044NXppUVZQdFRXOWs4M0VkanZHa1lSUjFGRFI1MzVfcWpTUTdHNHRjd0pF0gGoAUFVX3lxTE01UTN2YkFnLXNmQnJEdENzTVVRUUVnU2ZPZjhYZF9kc3FlMzkzR3lyUTNQQkhGdVJKczNNREdBbzY5cThBNFpYZEZVN1FscG13UFlpQWhxSUhoNm9JRmdXSW0zcHhVVFFzOWNLVk1MYzJLbmRnZXV1dGQzR28wQ0cwNTBieU1KRGZFTEQyRHIwU015TmNhRXZpRmFoXzMydWpOVHh4c0FlTw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 19:54:22 GMT"
-    },
-    {
-      "title": "Duelo y actos oficiales por la muerte de Pasqual Maragall",
-      "source": "Gencat",
-      "summary": "Duelo y actos oficiales por la muerte de Pasqual Maragall Gencat La familia de Pasqual Maragall agradece todas las muestras de afecto EL PAÍS Elogio del político cultural La Vanguardia \"Esto es un coñazo, vamos a ver a Mayte Martín\": Maragall, el alcalde impun",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbjFJcXNadkdFWG55U21Zbk5PTURzaG5TZE1HcmYwdXNoNlhwT0ZoMXF2Qm5HUW9ZX0R5d1NtZnVBbDQzTHpGOTM1MFAyaUhXYnJFTWI4dzBKLW5pSnpzWGZrejZyZXJGNXpCc2xCQjlxVlBTb1pxRjMxN29tQXBLZ2lWeVd4Z1BxRi1WV1RhQXpBUQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 11:51:04 GMT"
-    },
     {
       "title": "La Fiscalía Europea pedirá al Congreso que levante la inmunidad a José María Sánchez (Vox) para investigar su contratación con fondos de la UE",
       "source": "LaSexta",
@@ -28,44 +12,60 @@
       "pubDate": "Fri, 18 Dec 2026 09:56:56 GMT"
     },
     {
-      "title": "Rajoy vuelve a defender a Fernández Díaz mientras voces del PP defienden que el expresidente debe alejarse de los actos del partido",
-      "source": "Cadena SER",
-      "summary": "Rajoy vuelve a defender a Fernández Díaz mientras voces del PP defienden que el expresidente debe alejarse de los actos del partido Cadena SER Fernández Díaz se beneficiará de su edad para acceder a la semilibertad tras su condena a 12 años de cárcel por Kitch",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZmh3Z1YyeEliUnkxQVVKTEdVSXRaRmhlRDlzSW1yNVFDZzVoMU4zOVBsQk5mVmVQd1YyZWVkR2pVdF9GMWh5ZDF6Y3J6cWVjSG1ybE9iMlVSMEpVSHVmRXhFZHhLczRtSG9sX0pHLXRWR0c3ZGJuSGRNV1VsVXIxSW9kQmdWWWNXSkZIM2hDRjJ1NDF0ZVBEa1pOelRqZjI4dWxNWjl2bVNKQ29naFNRVFgybUNBdkt2NUQtR0RCN2NkM1JOLUFTa2JCQ1VNZ0RYWmVueG9fSzBRRTBVLTlyQXpYbTh6cHYxX0dmeVppSGlDaEtjUnpVeUtrWTlpdkpnUW9oNkpXSkQySjcyREowSDJwa9IBpwJBVV95cUxOcHNzMnhzb3NvbXpMYkpTa19qb2lIM1JKVXFHaGJleG5pYkMwVk1CLVhrbjdoNERlMDBfRVZ3Y2Fra0NFb3ZWeExhdXB6ZjdVVmZjSzRGLW9lTFY2emRqbXlqcDZ1YXNpY0M5cEZZYlo5a1IyMHJDNThMc0dvMWJWVXBTczZEeTJ3YVZEM0JxZHNkWE9EcnFQR3ZhTGhOYjZxdzM2MUlhWmd4dzlwRF9OX2RwbU16OGJWTktoSGE0R1oxaEs2X1JUTXBDaEdGdW9odG1iVnhZenBXYmd6S2Y3ZjJLQmtOMk1zaTk3SG9LaExLV2NsbEQ0UTVBajRWTUQ1R0ttcDB5V0ZEMUh2T3hkV3Jyc21VSGxBWk1KVXNjS25kZkg4RHNr?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 09:50:29 GMT"
-    },
-    {
-      "title": "Puigdemont deja su escaño en el Parlament: \"Hoy damos por cerrado el ciclo de la represión\"",
-      "source": "elDiario.es",
-      "summary": "Puigdemont deja su escaño en el Parlament: \"Hoy damos por cerrado el ciclo de la represión\" elDiario.es Puigdemont deja su acta de diputado y abandona el Parlament El Mundo Puigdemont renuncia a su escaño en el Parlamento de Cataluña cmmedia.es Carles Puigdemo",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUhDZDAzTEJUaHkzTWRISVNBakh5emQ4MktlT3Ztbm1TT25RbF9tOTd6UHR1Q1FpVDMwWHVkT3pmWWd0RElQY2twNFNHR1dFRHpGTV82OUpNaGdGS2xHdnJrTXBGQjg0a0ZUeXF2MWdjSDJPMGxTc3lYMkNkZFNmMVRBRkpMY2JSQWhlSmE4b28wNF8tQXFSSWtpVEE3SDNXRS1zOFppM0YweUNZc1gtbzJfVHJub28?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 08:17:37 GMT"
-    },
-    {
-      "title": "El campo español volverá a Bruselas en enero contra el recorte de la nueva PAC",
+      "title": "La Cámara Alta alemana abre la puerta a examinar la ilegalización de la ultraderechista AfD",
       "source": "La Voz de Galicia",
-      "summary": "El campo español volverá a Bruselas en enero contra el recorte de la nueva PAC La Voz de Galicia Hansen alerta a ASAJA de que, sin acuerdo a tiempo, no habrá dinero para la PAC en 2028 Asaja - Asociación Agraria Jóvenes Agricultores Decenas de agricultores y g",
+      "summary": "La Cámara Alta alemana abre la puerta a examinar la ilegalización de la ultraderechista AfD La Voz de Galicia El Bundesrat acuerda estudiar la ilegalización de la AfD y abre una brecha en el federalismo alemán El Mundo La Cámara Alta alemana impulsa el examen",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMS00b3pJN0x0SU1VbnEyc2VuNkZMTC1mOGRzRWJZd3dodW40c3BYT01Db1JPVzR1OHdUOFdoZlNsdnB6UDZFNzVyZ2VLcV9wUFFtcFdnS3ROYVZ4d2R5Q0U0MjEtTC1sMWtsam14SkVpQlVfM2lIWnlaTENJSkNBamppT1ctVkl4c2h3NTVlTEEzMVlxTmdXWnJQNHQzYl9qQzI0TVRqTjNzdkgydF9zXzhYdkV2UU16T3l6MW9TTzZvQWM1bm9yWTltTVN2RzI2OGoxS0JvQ1FVME1Sc25LVWJFa2h4Z1pGc1lNa0hETTB0SjVscW5WbEZwUmxZZ9IBmgJBVV95cUxOa0l0Z1dYbll0ZFZ4Z2VSVi0tV3c3SmhfRExub0J4MExxellHM0xlZHJjSFB3ektvNkRGRll3Z1Vmbks3ZlNOdC1ob05kSC1MY3lJUDU5XzVFYWxXeHo0QzZ6bG9OLUlBYk1lUkp0M3JRTlVqa1Q3dnY0WENVV3ZsNEFfRXU4QXlLWEFSdHB3ZjVfMGlOVmhZdGRlWUw5RloySFRFTU5XMFB0dnM4NjU2YU5obFhKQmpJc0oyZzNJUWxNdDkyRGpfOUJ3Vnd5Y25WYXNIb0JCcml1bkNSQmNVZGZ4X0xMc3ktWEx4TWNfTmRFX2RqXzBiVzhDaUI4SUFwZ3EzNVgxV3owN0NSMWlQUXJhYTF4Ql85SHc?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 04:03:01 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb19ZY0dJcG5FZG9YcHBnbGtzZDZNaUtENHdSb2RkU1A2WkNaVHE1d0tINnVaTzMyeS1mbFdVQU5wYlh1cGQ4STF6WGlkeWFfYWUxeERoT2pUTHlBYkxWbC00MkZUMTR3NUJndFRyN0RrNE1DQnItdnVaVGtIenpNNXozNTkyYTVEYlF0cVZVb05fMk5velpVRjc0WHVMM2hYVFF0eG1tc2lxRFo1NTIzcDRCNjJuOC1jaFRqOVVQcW9RU2k5MzlSRFhrbS1lVmRWOGw4ZGVrLV9XTnJZT19YM0ZBRnI4TUpXdVBWVjNjZkVlMnhlbWFzbNIBlAJBVV95cUxPcFNIcTFDeVZoV0FSZXZGeUloSVJuMDBYMlBKUFZOT05GZmZIOHlGSnZOV3k4RHRCVHc4RHc0ZDNwUVpSclJxZDlxWlB2UkstMzE3eDZaeFBMSkJ6Z3Yxa1RtOU9MSVZqcm1oYXU4SWNKcWRHQkUtV0JKbmJ2RGRRZnozLWVzU2txQVZrTzhXaTV2YTl0TUFGSTQzVXN5UER4Y2E0QWxrbnA4SU9HdDJpcE1PcC1xZWl5bE9sMXFkY3ZxWUpkRmFXN01jQVRYMWluNWpjUm9pMUVPRFBQT01EdW81dk5aalh6UmtxOWlKdlU3S1ZKWVhkTmRZRVJqM005WHZaeEpGZFRUcE9ta25OX0JtbFo?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 12:50:12 GMT"
     },
     {
-      "title": "El tiempo, hoy, 18 de diciembre en España: Lluvias generalizadas y descenso de la cota de nieve, antesala de la borrasca Diane",
-      "source": "RTVE.es",
-      "summary": "El tiempo, hoy, 18 de diciembre en España: Lluvias generalizadas y descenso de la cota de nieve, antesala de la borrasca Diane RTVE.es Un nuevo frente azota 18 provincias con nieve, lluvia, viento o mala mar El Mundo Viernes pasado por agua y con mucho oleaje,",
+      "title": "La Audiencia Nacional investiga irregularidades en México al amparo de la ley de nietos",
+      "source": "El Confidencial",
+      "summary": "La Audiencia Nacional investiga irregularidades en México al amparo de la ley de nietos El Confidencial La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos' ABC El juez Pedraz investiga a la cónsul de México por dar nacion",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR19BTmtVdEJFcTkwdXdTNEhlMXI2dktVamVJT0hUMEc2dFBUZkNURmo2bVNIOHZWVXZVMkdfdGFQWlBPaDBDVkhnOFAzNE1xc29sVVRjNm9jXzFEc1J1V2VGeXdLZ0d6M2VmRW1kQVJQWEttSDRWVy1WRVpSV0hLcG0wMUVkQ3l0NUFBWjVsYkhLMTVT?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 00:15:39 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZFR5OUtaWmhLSzBRWHltM1VtTTJqaHBTWWJvUENnOEZmZEQ2dUZoa2lndEpoNXVtTzY3dHp0Wk14OGRXOTVkV0N3alJxRklKam5PLU1URDNzaXJoaVNyRlYzVWFQdW5RODYzTGtCby0wNXZBNmJlazl2a1RMZWM1bTVHbkptTml5ZEtYTDF4aERBZTcyYUpKU19SVE41MkxYUWt6NF9kTVdkaElva2VhaUc5bko0TXhqSXR1aHRLYU4tZXJXdUE0azY0Q093b1RRX1V0TnBCVXotdXZ6dVE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 09:16:00 GMT"
     },
     {
-      "title": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo",
-      "source": "RTVE.es",
-      "summary": "La firma de hipotecas cae cerca de un 20% en octubre por el encarecimiento del crédito, pero los precios siguen subiendo RTVE.es La firma de hipotecas cae un 20% en octubre y confirma el frenazo del mercado inmobiliario EL PAÍS El mercado inmobiliario español",
+      "title": "Puigdemont renuncia a su escaño en el Parlament: \"Se ha cerrado el ciclo que me llevó al exilio",
+      "source": "El Diario Montañés",
+      "summary": "Puigdemont renuncia a su escaño en el Parlament: \"Se ha cerrado el ciclo que me llevó al exilio El Diario Montañés Puigdemont deja su acta de diputado y abandona el Parlament El Mundo El otro regreso fugaz de Puigdemont: se va del Parlament para ver si puede v",
       "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaDNnTHdFeWNpY1VsUEVSOER3YTBUNXdWSzZhNFVGbnQ0X2xpeUFmZTFqRUxENGFRUDNwWEhCenlLdDZCWVpOcnhYaGVKOHpiTVJwOV9DdjFCQmJCWTVNUTV5ZnN1ZjJuWHY5MVlibWF3a0lXZDhZZnF1Q1pBTWU2SHd1anhZeHRFMGlSbjV1YmFiN1ZETjFzOHN0Vm5SRnpsQThQS3pyX1BWWmFRMktKRlNJelhYc1hCNXMtUmlZRGRqbERXQkdwOFA3ODh5TGtmb1E?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 09:35:38 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEdOUi1keVd4djBqWmtib2prTmY0dl9xMUVfZUd5d3FRcTNuVGI1allMUjdYNDJ2a1FtMjBOUEdxcGlyc1h5bGo5V0hKQ2lQNVRwZWpBWmRCbFZ1aHNlX01FWG9reUFuZVR2aGRRUzJYZ2dnLXc4ZzM3YWVPVFZUdXhxcFprSUhLVDZVdElBNDI3VmJ4Y25TYjlxZFdXakdxSE5lTFlPdjF1bnlST0lhSC1nS0ZoMXJIUkE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 09:05:14 GMT"
+    },
+    {
+      "title": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género",
+      "source": "elDiario.es",
+      "summary": "Prisión sin fianza para el exciclista Óscar Freire acusado de delitos de violencia de género elDiario.es Prisión para el exciclista Óscar Freire tras ser detenido por agredir a su exmujer y a la actual pareja de ella EL PAÍS Las explicaciones de la abogada de",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU3h1SnU1eldDaVFFWE9aSnpnaV9qWTd3eWxlelI3ZUMybWxBMW5RSDU4R3lUQlQ5QXNmNURJV0E3OXlJSndvaWFhYUlCWXRELV81V1NZajBwUnRVako4N3VpRm9pWDYyNG5XNV9UTGJhUzJOc0dLQkJia0VKWDFjQjFnU3l0OFRWbnc2YVlRV3ZkWU5UQWNZcndDa2JlNWJQeElhVjNuS0ZKVldzYTBXX243WlZyenVhbGNGYmppNFA3N2ZvVzdF0gHMAUFVX3lxTE1NYi1yOHBKOEpIQjdiM0lsb1FiRzBjeTVrLUoxR2x3QnVqNlkyUnpqQjdBUDBwNUJ4ck9NRjFnMm1Jelk4UGdCS2tJT1l3VXA5WVNpNmFHYU4xQ2lzWm15WlZkRmhlWTczbERuSGVoc2NXNkhoczJiSlVXMThPNmItNnNfOVZrRHhidnNfSGtiQlB3WE9jVlNnUEVra2FTS25EcURGUFlXVjNJcnNRZnRPSzhQb0pIeFZPZmk4TEswYjdtNHdCQ3NqQWxHVA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 13:06:21 GMT"
+    },
+    {
+      "title": "La número 2 de Interior defiende ante la juez que la situación en Ceuta era \"gestionable\" según los datos que tenían",
+      "source": "Cadena SER",
+      "summary": "La número 2 de Interior defiende ante la juez que la situación en Ceuta era \"gestionable\" según los datos que tenían Cadena SER La número dos de Marlaska declara a la juez que el ministro conocía las decisiones que tomaba sobre la crisis en Ceuta El Mundo La ‘",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV0dfQjRnSkprVUxpY2EteTRidlUtS1M0ZFJkenA2eFRTTDUtRmlHRUxnMlkzeGdKMjdnT05aZVNMSU00d28yZU1tSm9qVV9QQ1NtOF83bUthaXZjbGdianIxZWVOSm9BbzM3MUVxMXRPMWRZck1malE2enNIRFIwamNpaEozakNkNk5pNUkwVV8wMnlrZkliYU5EUUkyd0VzWm5Ebk9MYm1LSmoxLWhrZTMzVzhIZlFNRXlNU2VOVXF5QmdDYkU0SngtMFhSci1QYUNHdUt3WVpScWY3M0V5NkhZYXU3cE9HNjVxejFETU1sTnZwSkN6dGpJUHLSAZACQVVfeXFMTkp6YXh6eVR3X2JZUE9xc09EM21Hd013azRQdFdobjQ5SFFReUQxYjcwdTJudFhhNGdnUFhCX3J5NFhoUlhfTVh4NDRXWWV5ODlLeWxDdHl4Ukl4WjVIbnlKUlRPRW43dnNpSjZGQjE2TWtXZHRhd3lKcmE0Ulk1T1B5TTBfb05iRnB2bU5LVHRRdFRwcFVfcGNoeDJiR3VfS01EZVZMX29DUl9xaEFRRWdRYnJsRXp6Yi1TekNMa0RyMzFzQllRNzluUWg3XzJ5MGlFc3RCNDc0SHVrQ0JGeTNWRUk1REYwaEktbkI4MDhKWmJXSkNfSHlnNUtfYjZuSmJsTmZ5cmZ2cy1YR3g2MmM?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 13:18:16 GMT"
+    },
+    {
+      "title": "La familia de Pasqual Maragall agradece el afecto recibido: “Estamos profundamente emocionados”",
+      "source": "La Vanguardia",
+      "summary": "La familia de Pasqual Maragall agradece el afecto recibido: “Estamos profundamente emocionados” La Vanguardia De presencias y ausencias La Vanguardia ¿Qué es la ciudad, sino la gente? El Periódico Huérfanos de Maragall EL PAÍS Maragall escrito en las piedras D",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMHk0ek1OZW1TYTZ3eWQ2ZVZSM21mTkRrR3d1d1Q3SXhQV0tfdW92aU1fM09IdXRUU08yMmVqNmZLdXRSUEJIcDM0YmM3emZfSjkzN3k3MjZicmRCZENZTVZ2azEtLTVEdHFvd1FtS1BrOGE0Sm5KRERlcFJxV1lqWTdYZlFjNHVIeEZZV2t5S2R0OHdaUzFrZFMtbmxGbU1HTjBuelpNaFJCOXVwSFhPU3laZlhxbC1mcmo0M3k2blVHUGF4aFRsS3hPUy1nUG0wd2fSAdcBQVVfeXFMTVQ5R1hvbjFnWFl4aVliMUE4a0JRYVpHTmxKeEl1NUFUcklqWTNNX0JtYVhOVXFhdGxhbXB4T01IWjhWZkprTHpuN092cVVraUIwcFh6RkM4R2dNbXQwQnNUbEJzWDJYQzdLZlRVZjhlSGhYN2FyTEhLY21uSml3THN3X21ReDdCanVMQkZSdWRiWTNSMEZteERhNmxsd0g3VnJHOWRCYmZCYUM4aHdCSHpobl80dUtvVzl4NlR6TDh4LWlqc25zMVNYNUo4ZWZxbHNBd3B2Skk?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 11:14:33 GMT"
+    },
+    {
+      "title": "Rajoy dice que la corrupción está ligada a la condición humana y no a un partido político",
+      "source": "Telecinco",
+      "summary": "Rajoy dice que la corrupción está ligada a la condición humana y no a un partido político Telecinco La respuesta de Rajoy cuando le preguntan si pide perdón por la 'Kitchen': \"Ehhh, jejeje… Adiós!\" Diario Público Fernández Díaz se beneficiará de su edad para a",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmI1RThVOW1wc2U1UE1HZmE0YWNHeHRKUEdDVmMtTUR0VXJrZXBQOXl2UERvWUx2dTBRMkRzSDZteVFyV2dmR1A3RzV0U1VZTVVmZlZlLTRFS09QbHgzaTBQeDluckxQV2tUWUt1ZnBQSmtqY3M2Ym8zRjU4anNNWEpOVzczbkZVbUpmMUU5cmxWQ2F3bW9ueFItYmJIRlM1MnNWeDFET3ZIMnoxY3dndl9HODN5eHhTZWh2NmlNXy1xMjJIajg4elROSVdESVU3RkYw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 11:34:32 GMT"
     }
   ]
 }
