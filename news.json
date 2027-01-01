@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:59:55.469579+00:00",
+  "updatedAt": "2027-01-01T22:09:25.509945+00:00",
   "source": "google-news-rss",
   "query": "",
   "items": [
@@ -22,18 +22,10 @@
     {
       "title": "Los Reyes de la Ilusión",
       "source": "Ajuntament de Barcelona",
-      "summary": "Los Reyes de la Ilusión Ajuntament de Barcelona La Cavalcada de Reis de Barcelona 2027: horari i recorregut RTVE.es Una fàbrica de caramels inspirada en la Nau Gaudí: així és la nova carrossa dels Reis de Mataró Capgròs Mataró culmina la renovació de la Cavalc",
+      "summary": "Los Reyes de la Ilusión Ajuntament de Barcelona Mataró culmina la renovació de la Cavalcada de Reis, amb l'Oca com a gran assignatura pendent Capgròs Una fàbrica de caramels inspirada en la Nau Gaudí: així és la nova carrossa dels Reis de Mataró Capgròs On es",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORFN0LThEbkh0dlJReWRTZldsQjdKZGtITjVXRVBhTVNIMjRhXzFfSUQyRC1ZUGMtRHQ2ZVEtVExCSnhQSmQtOVhQQzdKMEdfNGQ5YXcxVEdCMTRGT1hBMmFrUTlnNlZaRmEwcXhncjNuT2hsVkhCYkdRZG9zc2pMZ0d6dllsdmJWQkFReTY4a0sxV01pWC1rVA?oc=5",
       "pubDate": "Tue, 29 Dec 2026 07:02:11 GMT"
-    },
-    {
-      "title": "El PSOE se suma al deseo del Rey de \"avanzar en democracia\"",
-      "source": "Diario Palentino",
-      "summary": "El PSOE se suma al deseo del Rey de \"avanzar en democracia\" Diario Palentino El rey dice querer que nos abracemos Diario Público \"El nuestro es un país enfadado por la desigualdad\" El Periódico El juguete de la Corona elDiario.es Una mañana, unos niños El Mund",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMDlReDJEZUpLWFZJR0RFU3NwVy1NNHU5Q2pPRy1uRkFvWFZRVEp6ZmZmTzYwVUdDdkNHZHdFclpkZXZ6WjFFUzRDNHhCMzAtUlRIT2pjY1NnSHdtTERHOWF5Wm1fQWM5ZkU4WVpCcTlfVkY5cWVxOUxBeFBXcnZfT0JPbWNIaFdLbEVrR2VqN0wwb2ZQbFFrV1hBLUJsRldVLXdpNFZCZTBUcTRjS1RCMUI4MF9vaXRrUWhyRkpESkJrNG03NFBLLS1lTFJkOElaeWx0UThnMA?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 17:13:52 GMT"
     },
     {
       "title": "El Congreso eliminará el uso de las lenguas cooficiales",
@@ -44,12 +36,20 @@
       "pubDate": "Tue, 29 Dec 2026 16:20:41 GMT"
     },
     {
+      "title": "Una semana después del ciberataque, la web de la DGT sigue caída y los concesionarios aún no pueden matricular coches",
+      "source": "20 Minutos",
+      "summary": "Una semana después del ciberataque, la web de la DGT sigue caída y los concesionarios aún no pueden matricular coches 20 Minutos El ciberataque a la DGT deja 60.000 coches nuevos sin fecha de entrega por el bloqueo a las matriculaciones El Mundo La Guardia Civ",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbEZpNWhjc01NaE5VT05hWWJjVlJ0TWRmbmQ4MjlNVWNKdUwzcjlMbmh6d09oSURYb2hiWlR4MFJ1Y3RYZ0hjdmJRc0hiS29wb1Z1aEFVTWZxOUNINzVNVUZYZGRoNTh4TVlwd0sybk1Xdkp1VzhNOUN5VEJIQmJZVWNYTzE3aEUxZmdfZS1qZWxCQ3Q3azdhUklHQVBwZzM1VVh0Q05RVEF4Zy11cERabXA2SFVDMW9zaHZIRmVkUWdPS0hfR2JXSE1FajFhOHBoOTNxNHBn?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 07:48:34 GMT"
+    },
+    {
       "title": "La Consejería de Cultura destina 2,75M€ para las artes escénicas, la música y el flamenco",
       "source": "Junta de Andalucía",
       "summary": "La Consejería de Cultura destina 2,75M€ para las artes escénicas, la música y el flamenco Junta de Andalucía La Consejería de Cultura destina 2.750.000 euros en ayudas para las artes escénicas, la música y el Flamenco ABC Las productoras andaluzas podrán solic",
       "image": "",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9EZEhyYjRrbThTMWFCUzFRX0ZPS3NLVVNXbzE0SGR0X0ktZklRS3ZUMmpzLXd2SXZhc2FJdjUwOTI5Nl9rN0JjVFFGbTZOZnI3VEtiQzI4Tzh3YUtGUGlNOGJXZjhlaEo1cXdWaDNIdDdYdDU2Wlp3MlFnMWtSNkpNTjFRejdqNFBzaGpGZjFDYWtJcGlCTGtCWWIwUQ?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 13:15:07 GMT"
+      "pubDate": "Fri, 01 Jan 2027 19:21:00 GMT"
     },
     {
       "title": "Resolución de 15 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación del registrador de la propiedad de San Bartolomé de Tirajana n.º 2, por la que se deniega la práctica de un a",
